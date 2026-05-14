@@ -1,0 +1,12 @@
+build/
+*.class
+
+# Configuration locale avec mot de passe
+src/metier/db.properties
+WebContent/WEB-INF/classes/metier/db.properties
+
+# Fichiers IDE / systeme locaux
+.metadata/
+*.log
+Thumbs.db
+.DS_Store

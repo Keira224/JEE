@@ -1,0 +1,4 @@
+db.driver=com.mysql.jdbc.Driver
+db.url=jdbc:mysql://localhost:3308/DB_MVC_CAT?characterEncoding=latin1&useSSL=false
+db.username=root
+db.password=VOTRE_MOT_DE_PASSE
